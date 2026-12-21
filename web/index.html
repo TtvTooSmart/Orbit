@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Orbit · Quick chat</title>
+  <link rel="icon" href="/mark.svg">
+  <link rel="stylesheet" href="/style.css">
+  <script defer src="/reading.js"></script>
+  <script defer src="/quick.js"></script>
+</head>
+<body>
+  <header>
+    <div class="brand"><img src="/mark.svg" width="30" height="30" alt="">Orbit</div>
+    <div class="models">
+      <select id="model" aria-label="Local model" disabled><option value="">Connecting…</option></select>
+      <button id="refresh" title="Refresh local models" aria-label="Refresh local models">
+        <svg width="17" height="17" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M20 11a8 8 0 1 0-2 6M20 4v7h-7"/>
+        </svg>
+      </button>
+    </div>
+    <button id="clear" disabled>New chat</button>
+  </header>
+  <main>
+    <section id="empty">
+      <img src="/mark.svg" width="70" height="70" alt="">
+      <h1>Quick chat</h1>
+      <p id="hint">Checking for local models…</p>
+    </section>
+    <div id="answer" role="log" aria-live="off" aria-label="Conversation" tabindex="0" hidden></div>
+    <form>
+      <label for="entry" class="visually-hidden">Message</label>
+      <textarea rows="2" id="entry" autofocus maxlength="12000" placeholder="Ask a question…"></textarea>
+      <div class="controls">
+        <span id="rate"></span>
+        <button type="button" id="reveal" hidden>Show all</button>
+        <button type="submit" id="send" disabled>Send</button>
+      </div>
+    </form>
+    <footer>
+      <span id="status" role="status"></span>
+      <span class="shortcut">Shift + Enter for a new line</span>
+    </footer>
+  </main>
+</body>
+</html>

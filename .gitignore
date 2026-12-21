@@ -1,0 +1,13 @@
+*
+!web/
+!tests/
+!/.gitignore
+!/README.md
+!/app.py
+!/runtime.py
+!/tests/test_chat.py
+!/web/index.html
+!/web/mark.svg
+!/web/quick.js
+!/web/reading.js
+!/web/style.css
